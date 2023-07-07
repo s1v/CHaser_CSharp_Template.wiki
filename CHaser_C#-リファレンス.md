@@ -5,22 +5,22 @@
 
 ## Client.Walk~
 ### Client.WalkUp
-> `return` ?
+> `return` 移動先周囲9マスの情報
 
 上に移動します。
 
 ### Client.WalkDown
-> `return` ?
+> `return` 移動先周囲9マスの情報
 
 下に移動します。
 
 ### Client.WalkLeft
-> `return` ?
+> `return` 移動先周囲9マスの情報
 
 左に移動します。
 
 ### Client.WalkRight
-> `return` ?
+> `return` 移動先周囲9マスの情報
 
 右に移動します。
 
